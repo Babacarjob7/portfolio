@@ -1,0 +1,34 @@
+import { Component } from '@angular/core';
+import { NavbarComponent } from './components/navbar/navbar';
+import { HeroComponent } from './components/hero/hero';
+import { AboutComponent } from './components/about/about';
+import { SkillsComponent } from './components/skills/skills';
+import { ProjectsComponent } from './components/projects/projects';
+import { ExperienceComponent } from './components/experience/experience';
+import { ContactComponent } from './components/contact/contact';
+
+@Component({
+  selector: 'app-root',
+  standalone: true,
+  imports: [
+    NavbarComponent,
+    HeroComponent,
+    AboutComponent,
+    SkillsComponent,
+    ProjectsComponent,
+    ExperienceComponent,
+    ContactComponent
+],
+  template: `
+    <app-navbar></app-navbar>
+    <main>
+      <app-hero></app-hero>
+      <app-about></app-about>
+      <app-skills></app-skills>
+      <app-projects></app-projects>
+      <app-experience></app-experience>
+      <app-contact></app-contact>
+    </main>
+  `
+})
+export class AppComponent {}
